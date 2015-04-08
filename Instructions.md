@@ -1,5 +1,3 @@
-## Instructions
-
 #### 1) Install and require gem
 
 <b>Using [Bundler](http://bundler.io/)</b>
