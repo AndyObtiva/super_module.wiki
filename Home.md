@@ -101,8 +101,3 @@ In other words, [SuperModule](https://rubygems.org/gems/super_module) furthers R
 https://github.com/AndyObtiva/super_module 
 
 The library is quite new and can use all the feedback and help it can get. So, please do not hesitate to add comments if you have any, and please fork [the project on GitHub](https://github.com/AndyObtiva/super_module#fork-destination-box) in order to [make contributions via Pull Requests](https://github.com/AndyObtiva/super_module/pulls).
-
-## Copyright
-
-Copyright (c) 2014-2015 Andy Maleh. See LICENSE.txt for
-further details.
