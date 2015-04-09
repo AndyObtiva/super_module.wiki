@@ -1,3 +1,8 @@
+### v1.1.1
+ 
+ * Added support for private and protected methods
+ * Added many more RSpec test cases, including testing of empty and comment containing singleton methods 
+
 ### v1.1.0
 
  * Brand new `self`-friendly algorithm that ensures true mixing of super module singleton methods into the including base class or module, thus always returning the actual base class or module `self` when invoking a super module inherited singleton method (thanks to [Banister](https://github.com/banister) for [reporting previous limitation on Reddit and providing suggestions](http://www.reddit.com/r/ruby/comments/30j66y/step_aside_activesupportconcern_supermodule_is/))
